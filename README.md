@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Moazzamm
 - 👀 I’m interested in Frontend Development & UI/UX Design.
-- 🌱 I’m currently learning UX Design and Javascript / React JS.
+- 🌱 I’m currently learning AI UX Design and Full Stack Dev.
 - 👉 My Skills : HTML,C, CSS, JS, Reactjs, Data Structures & Algo.
 - 📫 Contact me : moazzammattu1@gmail.com
 
